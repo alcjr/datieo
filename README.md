@@ -21,4 +21,6 @@ Crea la clase en `apps/agentes/<agente>/skills/`, define `nombre`, `entrada`, `s
 Añade el paso al `pipeline` del agente y un test.
 
 ## Estado
-Fase 0 hecha. Implementadas: `detectar_formato`, `calcular_hash`. Pendientes con contrato: extractores, `generar_canonico`, `enrutar_elementos`.
+Fases 0 y 1 hechas. Implementadas: `detectar_formato`, `calcular_hash`, `extraer_docx`, `extraer_pdf`, `generar_canonico`, `enrutar_elementos`. Pendientes con contrato: `extraer_xlsx`, `extraer_imagen`, `extraer_geo`, `detectar_coordenadas` (Fase 2).
+
+Tests: `make test` (los de integración necesitan la base PostgreSQL con PostGIS y pgvector de `docker compose`).
